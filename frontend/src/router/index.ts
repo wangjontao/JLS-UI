@@ -15,6 +15,7 @@ const routes = [
     component: () => import('@/layouts/default/Default.vue'),
     meta: { requiresAuth: true },
     children: [
+      { path: '/landings', name: '落地绑定', component: () => import('@/views/Landings.vue') },
       {
         path: '/',
         name: 'pages.home',
@@ -89,7 +90,7 @@ const router = createRouter({
   routes,
 })
 
-const DEFAULT_TITLE = '2S-UI'
+const DEFAULT_TITLE = 'JLS-UI'
 let loadLive: LiveSub | null = null
 
 // Chunk names carry a content hash and build.sh wipes web/html before copying, so
@@ -132,3 +133,4 @@ router.beforeEach((to) => {
 })
 
 export default router
+

@@ -5,7 +5,7 @@
       <Logo :size="34" />
       <div style="flex: 1;">
         <div style="font-weight: 800; font-size: 16px; letter-spacing: -.02em; line-height: 1;">
-          2S<span style="color: var(--text-3); font-weight: 700;">-UI</span>
+          JLS<span style="color: var(--text-3); font-weight: 700;">-UI</span>
         </div>
         <VersionMenu />
       </div>
@@ -34,7 +34,7 @@
 
     <div class="sidebar-foot">
       <a
-        href="https://github.com/shenaba/2s-ui"
+        href="https://github.com/wangjontao/JLS-UI"
         target="_blank"
         rel="noreferrer"
         class="gh-link"
@@ -68,6 +68,7 @@ type NavItem = { title: string; icon: string; path: string; count?: () => number
 type NavSep = { sep: string }
 
 const nav: (NavItem | NavSep)[] = [
+  { title: '落地绑定', icon: 'outbound', path: '/landings' },
   { title: 'ui.nav.home', icon: 'home', path: '/' },
   { title: 'ui.nav.inbounds', icon: 'inbound', path: '/inbounds', count: () => data.inbounds.length },
   { title: 'ui.nav.clients', icon: 'clients', path: '/clients', count: () => data.clients.length },
@@ -103,3 +104,4 @@ const go = (p: string) => {
 }
 .gh-link:hover { background: var(--surface-3); color: var(--text); }
 </style>
+

@@ -5,8 +5,8 @@
     </Btn>
 
     <div style="min-width: 0; flex: 0 1 auto;">
-      <h1>{{ $t(`ui.title.${pageId}`) }}</h1>
-      <div class="page-sub">{{ $t(`ui.sub.${pageId}`) }}</div>
+      <h1>{{ pageId === '落地绑定' ? 'SOCKS5 落地绑定' : $t(`ui.title.${pageId}`) }}</h1>
+      <div class="page-sub">{{ pageId === '落地绑定' ? '管理入口与固定落地出口' : $t(`ui.sub.${pageId}`) }}</div>
     </div>
 
     <div class="grow" />
@@ -120,3 +120,4 @@ const doLogout = () => logout()
   .user-chip { height: 38px; padding: 0 5px; }
 }
 </style>
+
